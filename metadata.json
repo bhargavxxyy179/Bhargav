@@ -1,0 +1,8 @@
+{
+  "name": "AI Study Planner",
+  "description": "A smart Study Planner featuring AI countdowns, custom timetable generations, Gamified XP systems, study-hour focus Pomodoro support, and an AI doubt solving helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
